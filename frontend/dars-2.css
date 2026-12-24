@@ -1,0 +1,18 @@
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input,
+select {
+    display: block;
+    padding: 8px;
+    font-size: 16px;
+}
+
+
+button {
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 16px;
+}

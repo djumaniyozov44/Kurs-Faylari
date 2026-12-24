@@ -1,0 +1,26 @@
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 15px;
+}
+
+.photo {
+    background-color: #a8dadc;
+    min-height: 120px;
+    padding: 12px;
+    font-size: 24px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+
+
+
+
+.p-3 {
+    grid-column: span 3;
+}
+
+.p-4 {
+    grid-column: span 2;
+}

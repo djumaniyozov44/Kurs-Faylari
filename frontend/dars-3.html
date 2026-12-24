@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="dars-3.css">
+</head>
+
+<body>
+    <header>
+        <h1>Chess Club Urganch</h1>
+        <nav>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#signup">Registratsiya</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2> Bizning club haqida</h2>
+            <p>Biz har hafta shanba kuni 10:00 da uchrashamiz.Yangi o'rganmoqchi bo'lganlarni kutib qolamiz</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6mmb4GePEoHbqTvM2Kg751KXpNuVEk8FgTBZllCc1pyK_2SAA4XsXheE9&s=10"
+                alt="Bolalar shaxmat oynayapti">
+        </section>
+
+        <section id="signup">
+            <h2>Registratsiya</h2>
+        </section>
+
+
+
+
+
+        <form>
+            <label for="ism">Toliq ismingiz:</label>
+            <input id="ism" name="ism" type="text">
+
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" required>
+
+            <label for="daraja">Darajangiz:</label>
+            <select id="daraja" name="daraja" required>
+
+                <option value="">Darajangizni tanlang</option>
+                <option value="beginner">endi boshlagan</option>
+                <option value="player">Qoidalarni bilaman</option>
+                <option value="strong">Musobaqalarda qatnashganman</option>
+            </select>
+
+            <div class="check">
+                <input id="qoidalar" name="qoidalar" type="checkbox" required>
+                <label for="qoidalar">Men hamma shartlarga roziman</label>
+            </div>
+            <button type="submit">Clubga qo'shilish</button>
+        </form>
+    </main>
+    <footer>
+        <p>Chess club Urganch, 2026</p>
+    </footer>
+</body>
+
+</html>

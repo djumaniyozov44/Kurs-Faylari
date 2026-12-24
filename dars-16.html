@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Dizayn</title>
+    <style>
+        body {
+            background-color: blue;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: white;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .box {
+            background-color: pink;
+            padding: 20px;
+            border: 1px solid black;
+        }
+
+        @media(max-width:768px) {
+            body {
+                background-color: orange;
+            }
+
+            .container {
+                grid-template-columns: repeat(2, );
+            }
+        }
+
+
+
+
+        @media(max-width:600px) {
+            body {
+                background-color: rgb(255, 0, 0);
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>men responsive mana</h1>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+
+    </div>
+</body>
+
+</html>
